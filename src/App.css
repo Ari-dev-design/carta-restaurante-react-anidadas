@@ -1,0 +1,24 @@
+.app {
+  min-height: 100vh;
+  background-color: #71cef3;
+}
+
+.main {
+  padding: 20px;
+}
+
+.loading-message {
+  text-align: center;
+  font-size: 24px;
+  margin-top: 50px;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin: 50px auto;
+  max-width: 600px;
+}

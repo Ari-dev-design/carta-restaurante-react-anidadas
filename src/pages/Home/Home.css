@@ -1,0 +1,87 @@
+.home {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(to bottom, #f0f8ff, #ffffff);
+}
+
+.home h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+  color: #004466;
+}
+
+.home p {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+.home .eslogan {
+  margin-top: 1rem;
+  font-size: 1.4rem;
+  font-style: italic;
+  color: #006688;
+}
+
+.btn-cta {
+  display: inline-block;
+  margin-top: 2rem;
+  background-color: #004466;
+  color: white;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.btn-cta:hover {
+  background-color: #006688;
+}
+
+.image-gallery {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 3rem;
+}
+
+.gallery-item {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  width: 180px;
+  height: 120px;
+  text-align: center;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.gallery-item:hover {
+  z-index: 10;
+  transform: scale(2.5);
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease, z-index 0.2s;
+  border-radius: 8px;
+}
+
+.gallery-item p {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #333;
+  background-color: white;
+  padding: 0.2rem;
+  border-radius: 4px;
+}
+
+.categoria {
+  display: block;
+  font-size: 0.9rem;
+  color: #006688;
+  font-weight: 500;
+}
